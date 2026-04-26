@@ -1,0 +1,6 @@
+@BE_LocalBite_HostAddress = http://localhost:5283
+
+GET {{BE_LocalBite_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Application/Application.csproj" />
+  <Project Path="BE-LocalBite/API.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructre/Infrastructre.csproj" />
+  <Project Path="Presistence/Persistence.csproj" />
+</Solution>
